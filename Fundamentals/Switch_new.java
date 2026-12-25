@@ -1,3 +1,4 @@
+package Fundamentals;
 public class Switch_new
 {
     public static void main()
